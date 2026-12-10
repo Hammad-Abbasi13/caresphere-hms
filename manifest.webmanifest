@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "CareSphere Hospital Management Demo",
+  "short_name": "CareSphere",
+  "description": "Premium responsive hospital management system demonstration",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7fb",
+  "theme_color": "#101c35",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
